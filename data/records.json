@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-31T17:33:48+00:00",
+  "fetched_at": "2027-01-01T17:46:58+00:00",
   "source": "Fort Wayne / Allen County, Indiana public-source pipeline",
   "status": "live_partial_with_stubs",
   "source_status": [
@@ -25,13 +25,13 @@
       "source": "code_violation",
       "url": "https://fortwayne-citizen-services.thesmartcity311.com/getrecentIncidents",
       "status": "live",
-      "detail": "Parsed 201 public 311 rows; excluded 8 non-property/intersection rows; kept 13 property-distress code rows after noise filtering."
+      "detail": "Parsed 199 public 311 rows; excluded 8 non-property/intersection rows; kept 14 property-distress code rows after noise filtering."
     },
     {
       "source": "probate",
       "url": "https://public.courts.in.gov/CourtCal/api/Hearing/List",
       "status": "live",
-      "detail": "Scanned 8524 Allen County public hearing rows; kept 29 probate/estate rows; 0 safely matched to tax/property owner records."
+      "detail": "Scanned 8597 Allen County public hearing rows; kept 29 probate/estate rows; 0 safely matched to tax/property owner records."
     },
     {
       "source": "assessor",
@@ -55,13 +55,13 @@
       "source": "assessor_property",
       "url": "https://gis1.acimap.us/imapweb/rest/services/QueryLayers/QueryLayers/MapServer/10",
       "status": "live",
-      "detail": "Parsed 60 public assessor/property records by exact parcel or address lookup; 0 lookup batches failed or timed out."
+      "detail": "Parsed 61 public assessor/property records by exact parcel or address lookup; 0 lookup batches failed or timed out."
     },
     {
       "source": "absentee_owner",
       "url": "https://gis1.acimap.us/imapweb/rest/services/QueryLayers/QueryLayers/MapServer/10",
       "status": "live",
-      "detail": "Checked 79 property-bearing records; 61 had mailing addresses; detected 27 absentee owners and 9 out-of-state owners."
+      "detail": "Checked 80 property-bearing records; 62 had mailing addresses; detected 27 absentee owners and 9 out-of-state owners."
     }
   ],
   "records": [
@@ -2331,7 +2331,7 @@
       "owner_lookup_status": "matched_from_public_assessor_property_record"
     },
     {
-      "id": "FW-cafb928649",
+      "id": "FW-298996e780",
       "owner_name": "Tax Delinquent Adapter Pending",
       "property_address": "Allen County Delinquent Property List",
       "property_city": "Fort Wayne",
@@ -2344,7 +2344,7 @@
       "parcel_id": "",
       "lead_type": "Tax Delinquent Source Stub",
       "lead_type_key": "tax_delinquent",
-      "filed_date": "2026-12-31",
+      "filed_date": "2027-01-01",
       "amount": 0,
       "score": 61,
       "subject_to_score": 43,
@@ -2362,6 +2362,82 @@
       "public_records_url": "https://www.allencounty.in.gov/824/Delinquent-Property-List",
       "notes": "Live Allen County delinquent property page is reachable; row-level parser is intentionally stubbed until the linked document format is locked down.",
       "source_status": "stub"
+    },
+    {
+      "id": "FW-a775a67f38",
+      "owner_name": "Cain Thomas R",
+      "property_address": "1301 W Jefferson Blvd",
+      "property_city": "Fort Wayne",
+      "property_state": "IN",
+      "property_zip": "46802",
+      "mailing_address": "1301 W Jefferson Blvd",
+      "mailing_city": "Fort Wayne",
+      "mailing_state": "IN",
+      "mailing_zip": "46802",
+      "parcel_id": "02-12-10-234-007.000-074",
+      "lead_type": "Code / Nuisance",
+      "lead_type_key": "code_violation",
+      "filed_date": "2026-12-31",
+      "amount": 0,
+      "score": 74,
+      "subject_to_score": 56,
+      "distress_count": 3,
+      "estimated_value": 0,
+      "estimated_equity": 0,
+      "hot_stack": false,
+      "distress_sources": [
+        "code_violation",
+        "trash_debris",
+        "nuisance"
+      ],
+      "tags": [
+        "code-violation",
+        "trash-debris",
+        "nuisance",
+        "property-record-matched"
+      ],
+      "public_records_url": "https://www.cityoffortwayne.org/311",
+      "notes": "Live Fort Wayne 311/code row. Case 261231-100334. Type: Debris. Status: Waiting.",
+      "source_status": "live",
+      "case_number": "261231-100334"
+    },
+    {
+      "id": "FW-dcf1b2439e",
+      "owner_name": "Galvan Joseph T Sr",
+      "property_address": "1314 Chute St",
+      "property_city": "Fort Wayne",
+      "property_state": "IN",
+      "property_zip": "46803",
+      "mailing_address": "1314 Chute St",
+      "mailing_city": "Fort Wayne",
+      "mailing_state": "IN",
+      "mailing_zip": "46803",
+      "parcel_id": "02-12-12-204-014.000-074",
+      "lead_type": "Code / Nuisance",
+      "lead_type_key": "code_violation",
+      "filed_date": "2026-12-31",
+      "amount": 0,
+      "score": 74,
+      "subject_to_score": 56,
+      "distress_count": 3,
+      "estimated_value": 0,
+      "estimated_equity": 0,
+      "hot_stack": false,
+      "distress_sources": [
+        "code_violation",
+        "trash_debris",
+        "nuisance"
+      ],
+      "tags": [
+        "code-violation",
+        "trash-debris",
+        "nuisance",
+        "property-record-matched"
+      ],
+      "public_records_url": "https://www.cityoffortwayne.org/311",
+      "notes": "Live Fort Wayne 311/code row. Case 261231-100230. Type: Debris / Cistern. Status: Waiting.",
+      "source_status": "live",
+      "case_number": "261231-100230"
     },
     {
       "id": "FW-82935c0e46",
@@ -2510,7 +2586,7 @@
         "property-record-matched"
       ],
       "public_records_url": "https://www.cityoffortwayne.org/311",
-      "notes": "Live Fort Wayne 311/code row. Case 261230-100157. Type: Debris / Cistern. Status: Waiting.",
+      "notes": "Live Fort Wayne 311/code row. Case 261230-100157. Type: Debris / Cistern. Status: Resolved.",
       "source_status": "live",
       "case_number": "261230-100157"
     },
@@ -2620,9 +2696,9 @@
         "property-record-matched"
       ],
       "public_records_url": "https://www.cityoffortwayne.org/311",
-      "notes": "Live Fort Wayne 311/code row. Case 261227-100044. Type: Bulk Trash Pickup. Status: Unresolved.",
+      "notes": "Live Fort Wayne 311/code row. Case 261227-100045. Type: Bulk Trash Pickup. Status: Unresolved.",
       "source_status": "live",
-      "case_number": "261227-100044"
+      "case_number": "261227-100045"
     },
     {
       "id": "FW-7486406680",
@@ -2732,44 +2808,6 @@
       "case_number": "261225-100020"
     },
     {
-      "id": "FW-1b52cb70f8",
-      "owner_name": "Wanek Jessica",
-      "property_address": "925 Northwood Blvd",
-      "property_city": "Fort Wayne",
-      "property_state": "IN",
-      "property_zip": "46805",
-      "mailing_address": "925 Northwood Blvd",
-      "mailing_city": "Fort Wayne",
-      "mailing_state": "IN",
-      "mailing_zip": "46805",
-      "parcel_id": "02-07-36-326-029.000-074",
-      "lead_type": "Code / Nuisance",
-      "lead_type_key": "code_violation",
-      "filed_date": "2026-12-24",
-      "amount": 0,
-      "score": 74,
-      "subject_to_score": 56,
-      "distress_count": 3,
-      "estimated_value": 0,
-      "estimated_equity": 0,
-      "hot_stack": false,
-      "distress_sources": [
-        "code_violation",
-        "trash_debris",
-        "nuisance"
-      ],
-      "tags": [
-        "code-violation",
-        "trash-debris",
-        "nuisance",
-        "property-record-matched"
-      ],
-      "public_records_url": "https://www.cityoffortwayne.org/311",
-      "notes": "Live Fort Wayne 311/code row. Case 261224-100015. Type: Debris / Cistern. Status: Resolved.",
-      "source_status": "live",
-      "case_number": "261224-100015"
-    },
-    {
       "id": "FW-3f2a6c55af",
       "owner_name": "Mary Jane Keesler",
       "property_address": "1824 Mary St",
@@ -2801,7 +2839,7 @@
         "property-record-matched",
         "probate-property-matched"
       ],
-      "public_records_url": "https://public.courts.in.gov/mycase/#/vw/CaseSummary/eyJ2Ijp7IkNhc2VUb2tlbiI6InRvZ05KLTFHVzBmMHJPSTBmbVUxOGJ0ajMtZWZfVmpYaHhkbThJeFpoYkUxIiwiSGlkZVRvb2xiYXJzIjp0cnVlLCJQQUxvZ28iOmZhbHNlLCJTUkNUIjoiVW9CVTJfa1Bwby1BNkhFblkyTkgxUDJNWlZsTlBBMUJfb2g5TExfUFV0NDEifX0=",
+      "public_records_url": "https://public.courts.in.gov/mycase/#/vw/CaseSummary/eyJ2Ijp7IkNhc2VUb2tlbiI6Ik85aDlxNXRINnpNdUJUaTdnVFBfcVZtSVZhdWg3Q0ZUOV9xT2laR1JMU00xIiwiSGlkZVRvb2xiYXJzIjp0cnVlLCJQQUxvZ28iOmZhbHNlLCJTUkNUIjoicUtLR2N1c1lVSFBjRWd1ZEY0OWtjWG1PUjRyMVJsM2VXdEtMM2FyYmotUTEifX0=",
       "notes": "Live Indiana court calendar probate row. Case 02D02-2306-ES-000015. Hearing: Hearing on Rule to Show Cause for Failure to File. Court: Allen Superior Court 2. Hearing date: 2027-01-04. No safe tax/property owner match found; property address left unknown. Public assessor owner search returned one safe property match: 1824 Mary St, Fort Wayne IN 46808 (Keesler William R & Mary J; Parcel 02-12-03-326-010.000-074).",
       "source_status": "live",
       "case_number": "02D02-2306-ES-000015",
@@ -2841,7 +2879,7 @@
         "decedent",
         "probate-name-only"
       ],
-      "public_records_url": "https://public.courts.in.gov/mycase/#/vw/CaseSummary/eyJ2Ijp7IkNhc2VUb2tlbiI6InNVTV9tR2hrb0lTN1BSX0VRZmZmYmFWN3U3c2FzQ2dvTnR4N092ZzNYamsxIiwiSGlkZVRvb2xiYXJzIjp0cnVlLCJQQUxvZ28iOmZhbHNlLCJTUkNUIjoiclVmQ2lGeTNjaDlKM1RfTGQwQllralkwaVlINGtmNjhkUVdRQmRMRl8xbzEifX0=",
+      "public_records_url": "https://public.courts.in.gov/mycase/#/vw/CaseSummary/eyJ2Ijp7IkNhc2VUb2tlbiI6IlFMTWpyZlZzTVJrZkFocVZPNmZhVzhoRzZuTFI5cHRGeXVmZzF6emowcFExIiwiSGlkZVRvb2xiYXJzIjp0cnVlLCJQQUxvZ28iOmZhbHNlLCJTUkNUIjoiR2tMVXhwbm5ibGxkQmFOTWlYeUlMcW1MeXlJUWRuNjNodlBGMGdrdi1qRTEifX0=",
       "notes": "Live Indiana court calendar probate row. Case 02D02-2312-ES-000044. Hearing: Hearing on Rule to Show Cause for Failure to File. Court: Allen Superior Court 2. Hearing date: 2027-01-04. No safe tax/property owner match found; property address left unknown.",
       "source_status": "live",
       "case_number": "02D02-2312-ES-000044",
@@ -2880,7 +2918,7 @@
         "decedent",
         "probate-name-only"
       ],
-      "public_records_url": "https://public.courts.in.gov/mycase/#/vw/CaseSummary/eyJ2Ijp7IkNhc2VUb2tlbiI6IjZtR2dXT2V2QWE1QzBERk1aU09admtDOW5pTFFibl9TR1BUakZMMEZlbFExIiwiSGlkZVRvb2xiYXJzIjp0cnVlLCJQQUxvZ28iOmZhbHNlLCJTUkNUIjoia1d0WFk0TUpJZF9HSmp4MDdjT2tlWGJyVFVkQnBNd0hWZUpIcWprUTBPVTEifX0=",
+      "public_records_url": "https://public.courts.in.gov/mycase/#/vw/CaseSummary/eyJ2Ijp7IkNhc2VUb2tlbiI6IkxMYjJCeGRpZkpFcDMxX0JLeG5xbEFHbEw0WVJ4bnVpNEJKbUo4Ri00TEExIiwiSGlkZVRvb2xiYXJzIjp0cnVlLCJQQUxvZ28iOmZhbHNlLCJTUkNUIjoiWGVzWVFvcEQ3UkRmU2ZjdDlsYWF6Vy1KYWlGSlJ1aGxfLVJDQ3ZnQjZMbzEifX0=",
       "notes": "Live Indiana court calendar probate row. Case 02D02-2611-EU-000589. Hearing: Hearing. Court: Allen Superior Court 2. Hearing date: 2027-01-05. No safe tax/property owner match found; property address left unknown.",
       "source_status": "live",
       "case_number": "02D02-2611-EU-000589",
@@ -2919,7 +2957,7 @@
         "decedent",
         "probate-name-only"
       ],
-      "public_records_url": "https://public.courts.in.gov/mycase/#/vw/CaseSummary/eyJ2Ijp7IkNhc2VUb2tlbiI6Ik44MWVway1CWmZ4Y3Q0TXNNY2hPRG5yNTZaTjhXS3dIVldYeDNaY01tancxIiwiSGlkZVRvb2xiYXJzIjp0cnVlLCJQQUxvZ28iOmZhbHNlLCJTUkNUIjoicWx3eG9OVW9oTmZUZTVmQ29LYW01NXB4d0Q2NzVYMi1uVWdVNnV4REx5azEifX0=",
+      "public_records_url": "https://public.courts.in.gov/mycase/#/vw/CaseSummary/eyJ2Ijp7IkNhc2VUb2tlbiI6Ik1vQndSenhGaGJHMlNkOXFneE94aEp3RFdTT0psZXFlUkxEeWVSbWYzSXMxIiwiSGlkZVRvb2xiYXJzIjp0cnVlLCJQQUxvZ28iOmZhbHNlLCJTUkNUIjoiZVc2aEV5UWI1V0s3RmpFX2RoS1E4UDhKVkYwdldHUWpicEtHRng4VlhyczEifX0=",
       "notes": "Live Indiana court calendar probate row. Case 02D02-2601-EU-000019. Hearing: Hearing. Court: Allen Superior Court 2. Hearing date: 2027-01-05. No safe tax/property owner match found; property address left unknown.",
       "source_status": "live",
       "case_number": "02D02-2601-EU-000019",
@@ -2958,7 +2996,7 @@
         "decedent",
         "probate-name-only"
       ],
-      "public_records_url": "https://public.courts.in.gov/mycase/#/vw/CaseSummary/eyJ2Ijp7IkNhc2VUb2tlbiI6Im9QNFNVSHloNmhEQzhIOFRmODFhUFk5SENMQVV0ZHV4RVg5ZjhEXzkzQjQxIiwiSGlkZVRvb2xiYXJzIjp0cnVlLCJQQUxvZ28iOmZhbHNlLCJTUkNUIjoidEpnWnp1WkJmQnQwZXNndHA1SW9GRGs5UDBEVGZZMzZiSmZDeUV5RmNHYzEifX0=",
+      "public_records_url": "https://public.courts.in.gov/mycase/#/vw/CaseSummary/eyJ2Ijp7IkNhc2VUb2tlbiI6ImIwSzdURkp2eGx1NlhwdHVsYjJVN2xvRGJLLWx1RzdFSG4xdTNIUU1vYk0xIiwiSGlkZVRvb2xiYXJzIjp0cnVlLCJQQUxvZ28iOmZhbHNlLCJTUkNUIjoiM2E3QmVsd00yNE5yWUw0UVpYdnZ6Rm9RSzhDdUd3ZGRxdndBMndNcVFIYzEifX0=",
       "notes": "Live Indiana court calendar probate row. Case 02D02-2603-EU-000111. Hearing: Pretrial Conference. Court: Allen Superior Court 2. Hearing date: 2027-01-07. No safe tax/property owner match found; property address left unknown.",
       "source_status": "live",
       "case_number": "02D02-2603-EU-000111",
@@ -2998,7 +3036,7 @@
         "property-record-matched",
         "probate-property-matched"
       ],
-      "public_records_url": "https://public.courts.in.gov/mycase/#/vw/CaseSummary/eyJ2Ijp7IkNhc2VUb2tlbiI6ImVwZXVoLTY5LUxwcDk4WXdZc3B6VG9HTkV3WHBKVGJYVGZpRnhuR1cyTTgxIiwiSGlkZVRvb2xiYXJzIjp0cnVlLCJQQUxvZ28iOmZhbHNlLCJTUkNUIjoidlBYdDlvRDNrb1NmdEhjQXVPcXd3SUxzbVZ4T20xZnpFOXJ1eENFU1ZCODEifX0=",
+      "public_records_url": "https://public.courts.in.gov/mycase/#/vw/CaseSummary/eyJ2Ijp7IkNhc2VUb2tlbiI6IkxZNzk2c2J2YnMzTS1QTS1sSV9xb0s4Mnh5SzFQbk9qSmxCc2xwejRHNTgxIiwiSGlkZVRvb2xiYXJzIjp0cnVlLCJQQUxvZ28iOmZhbHNlLCJTUkNUIjoiX19HQlFiRmUwOGZiVVlzWFhRWDljLTRHcDd2N2I1OGlXZS1sWkExOE9kZzEifX0=",
       "notes": "Live Indiana court calendar probate row. Case 02D02-2609-EU-000467. Hearing: Hearing. Court: Allen Superior Court 2. Hearing date: 2027-01-07. No safe tax/property owner match found; property address left unknown. Public assessor owner search returned one safe property match: 6009 Sawmill Woods Dr, Fort Wayne IN 46835 (Warren Virginia A; Parcel 02-08-17-458-035.000-072).",
       "source_status": "live",
       "case_number": "02D02-2609-EU-000467",
@@ -3038,7 +3076,7 @@
         "decedent",
         "probate-name-only"
       ],
-      "public_records_url": "https://public.courts.in.gov/mycase/#/vw/CaseSummary/eyJ2Ijp7IkNhc2VUb2tlbiI6IkFWV0tOSkN6UFlCWFM0SkZkbV81UG9YamFfY0ktb2k2aFF2R3NTMkdOakkxIiwiSGlkZVRvb2xiYXJzIjp0cnVlLCJQQUxvZ28iOmZhbHNlLCJTUkNUIjoieFFncU1QMndnQUptOHlFUXoyRUZMSW9ScHJzNG9pNUo1bTJtTG5XNGFXczEifX0=",
+      "public_records_url": "https://public.courts.in.gov/mycase/#/vw/CaseSummary/eyJ2Ijp7IkNhc2VUb2tlbiI6IldQSjNXRC1XU0taS0swTlA4STdxTno1RUxOenN2QTdpcnY1bDIzZW1JSjQxIiwiSGlkZVRvb2xiYXJzIjp0cnVlLCJQQUxvZ28iOmZhbHNlLCJTUkNUIjoicmNWb2VwdW1OZ2ZyRFlTcC1OQWc5eEIxT2taRWxLcDhkZHV5djFibEpTWTEifX0=",
       "notes": "Live Indiana court calendar probate row. Case 02D02-2405-EU-000256. Hearing: Hearing on Rule to Show Cause for Failure to File. Court: Allen Superior Court 2. Hearing date: 2027-01-11. No safe tax/property owner match found; property address left unknown.",
       "source_status": "live",
       "case_number": "02D02-2405-EU-000256",
@@ -3077,7 +3115,7 @@
         "decedent",
         "probate-name-only"
       ],
-      "public_records_url": "https://public.courts.in.gov/mycase/#/vw/CaseSummary/eyJ2Ijp7IkNhc2VUb2tlbiI6ImcxSlpoMzF5bDEwNVZIVml6Z1QxSk5rcEJkOXRHejFMVldTRlAzQk1DRXMxIiwiSGlkZVRvb2xiYXJzIjp0cnVlLCJQQUxvZ28iOmZhbHNlLCJTUkNUIjoiX2VfUXppR255NmdzWDZCcUhoQ1owX0k3ZzYxUUlGcmVqV2RxOTJSVVMwczEifX0=",
+      "public_records_url": "https://public.courts.in.gov/mycase/#/vw/CaseSummary/eyJ2Ijp7IkNhc2VUb2tlbiI6InlvVXQ1d0VhUGFoRWxKUUhvYVNyWnlRdjNsaVoxSzFTLU1mTk1VTFM0RGcxIiwiSGlkZVRvb2xiYXJzIjp0cnVlLCJQQUxvZ28iOmZhbHNlLCJTUkNUIjoiLUxIck4waVp6aDU2ZzZucVhsekxUd3ZCRXRITVczVnBhQVROTXdVVGFGRTEifX0=",
       "notes": "Live Indiana court calendar probate row. Case 02D02-2406-EU-000303. Hearing: Hearing on Rule to Show Cause for Failure to File. Court: Allen Superior Court 2. Hearing date: 2027-01-11. No safe tax/property owner match found; property address left unknown.",
       "source_status": "live",
       "case_number": "02D02-2406-EU-000303",
@@ -3117,7 +3155,7 @@
         "property-record-matched",
         "probate-property-matched"
       ],
-      "public_records_url": "https://public.courts.in.gov/mycase/#/vw/CaseSummary/eyJ2Ijp7IkNhc2VUb2tlbiI6IlpxY1pkRzZpeEliNTZ1NldOT1B3Nkc3MkY5NG0zTXlWMFJ0TGY4NXlIVmcxIiwiSGlkZVRvb2xiYXJzIjp0cnVlLCJQQUxvZ28iOmZhbHNlLCJTUkNUIjoiVWR3U3lrY3lBYjZPT0JvTS10N3c5a2stNkN6cXNmSDRjZEthWm5RZW5HczEifX0=",
+      "public_records_url": "https://public.courts.in.gov/mycase/#/vw/CaseSummary/eyJ2Ijp7IkNhc2VUb2tlbiI6Im1RN25MYXdITEVSNXgxUy00cnduaUx5elZUdVZiWmVGdDlwQ09aSGNYeUUxIiwiSGlkZVRvb2xiYXJzIjp0cnVlLCJQQUxvZ28iOmZhbHNlLCJTUkNUIjoiajNoUWJqQ0NNUWRiQ2h3M3VGTHB6WEl5WHBwSDhFaUh0THFFX3FkWW5JTTEifX0=",
       "notes": "Live Indiana court calendar probate row. Case 02D02-2609-ES-000023. Hearing: Hearing. Court: Allen Superior Court 2. Hearing date: 2027-01-12. No safe tax/property owner match found; property address left unknown. Public assessor owner search returned one safe property match: 1837 Cherokee Rd, Fort Wayne IN 46808 (Kellogg Rita K; Parcel 02-07-34-376-002.000-074).",
       "source_status": "live",
       "case_number": "02D02-2609-ES-000023",
@@ -3157,7 +3195,7 @@
         "decedent",
         "needs-property-review"
       ],
-      "public_records_url": "https://public.courts.in.gov/mycase/#/vw/CaseSummary/eyJ2Ijp7IkNhc2VUb2tlbiI6ImRiZzNWZ1NDalhsaVBGVXhXMkRiRUpnZzUxUHh1OVVUR2toc21PUEdQek0xIiwiSGlkZVRvb2xiYXJzIjp0cnVlLCJQQUxvZ28iOmZhbHNlLCJTUkNUIjoiVWR3U3lrY3lBYjZPT0JvTS10N3c5Z0p2ejdkQ2ZESl9BXzZJUV9HY3FfMDEifX0=",
+      "public_records_url": "https://public.courts.in.gov/mycase/#/vw/CaseSummary/eyJ2Ijp7IkNhc2VUb2tlbiI6IjFkbnA1TDluQzluV1d0b3c0MzI4VXF4bHJPS3A5cFBlUm5aWjNOWWlPY28xIiwiSGlkZVRvb2xiYXJzIjp0cnVlLCJQQUxvZ28iOmZhbHNlLCJTUkNUIjoiM2dYUTc3TDhwWG8tZ3RmdWlNNzhnRUdaWGV2Ri0xUVlYcUl6c0Z5SnJyTTEifX0=",
       "notes": "Live Indiana court calendar probate row. Case 02D02-1912-EU-000570. Hearing: Attorney Conference. Court: Allen Superior Court 2. Hearing date: 2027-01-12. No safe tax/property owner match found; property address left unknown. Public assessor owner search returned 2 possible property candidates; review before using: 17572 Silhouette Trl, Huntertown IN 46748 (Ellison Scott & Linda; Parcel 02-02-09-297-001.000-058; Mailing 211 Creekside Ct W, Huntertown IN 46748); 211 Creekside Ct W, Huntertown IN 46748 (Ellison Scott; Parcel 02-02-16-126-012.000-058).",
       "source_status": "live",
       "case_number": "02D02-1912-EU-000570",
@@ -3197,7 +3235,7 @@
         "decedent",
         "probate-name-only"
       ],
-      "public_records_url": "https://public.courts.in.gov/mycase/#/vw/CaseSummary/eyJ2Ijp7IkNhc2VUb2tlbiI6IjNzMHBVQm9iU1lEekgtVmZKUFZNcnV1WXdtdUc3alI2cmlIWWI5ZTl0U3MxIiwiSGlkZVRvb2xiYXJzIjp0cnVlLCJQQUxvZ28iOmZhbHNlLCJTUkNUIjoiR2x1Z1VoalBUWDV1LUJ0cFdZenBwSTgzVzRzWmN4WndOWkxyZUtReFc5ODEifX0=",
+      "public_records_url": "https://public.courts.in.gov/mycase/#/vw/CaseSummary/eyJ2Ijp7IkNhc2VUb2tlbiI6IloySjVHZWkwanVEdjZXOVdTUFliaTQtT25NenZUaDllcFhQVmFSSjNPcm8xIiwiSGlkZVRvb2xiYXJzIjp0cnVlLCJQQUxvZ28iOmZhbHNlLCJTUkNUIjoiNVVFRGt1VERNNFRzXzA0eElIXzFwbXNNUzBIdWRETG9DSy0zYzJ3MG53UTEifX0=",
       "notes": "Live Indiana court calendar probate row. Case 02D02-2210-EU-000644. Hearing: Hearing on Rule to Show Cause for Failure to File. Court: Allen Superior Court 2. Hearing date: 2027-01-12. No safe tax/property owner match found; property address left unknown.",
       "source_status": "live",
       "case_number": "02D02-2210-EU-000644",
@@ -3236,7 +3274,7 @@
         "decedent",
         "probate-name-only"
       ],
-      "public_records_url": "https://public.courts.in.gov/mycase/#/vw/CaseSummary/eyJ2Ijp7IkNhc2VUb2tlbiI6Ijg3S1c5QVdPOVZuZFpjenloSHlFdVZzNFZjX1RHX3JSUmpSSWYyeVBqTEkxIiwiSGlkZVRvb2xiYXJzIjp0cnVlLCJQQUxvZ28iOmZhbHNlLCJTUkNUIjoiVGxFSUxEQ1RyUmxNWVItZUI2dzh0QmFnUnJ6VXdicjVrWDdoRnU3Y0lDSTEifX0=",
+      "public_records_url": "https://public.courts.in.gov/mycase/#/vw/CaseSummary/eyJ2Ijp7IkNhc2VUb2tlbiI6IjNzb1ZUWEVwb0tPVnZKQ1VLdjdqY2p2Y0VYWjB5a3N1Q1JXcVQyTUpqZlUxIiwiSGlkZVRvb2xiYXJzIjp0cnVlLCJQQUxvZ28iOmZhbHNlLCJTUkNUIjoiSjZESk1pRXBPbjBINk5QODdWRWo3ZGpvdTN5YmIxUGR1RXRnenl5cWtwbzEifX0=",
       "notes": "Live Indiana court calendar probate row. Case 02D02-2610-EU-000567. Hearing: Hearing. Court: Allen Superior Court 2. Hearing date: 2027-01-14. No safe tax/property owner match found; property address left unknown.",
       "source_status": "live",
       "case_number": "02D02-2610-EU-000567",
@@ -3275,14 +3313,14 @@
         "decedent",
         "needs-property-review"
       ],
-      "public_records_url": "https://public.courts.in.gov/mycase/#/vw/CaseSummary/eyJ2Ijp7IkNhc2VUb2tlbiI6IktzUVkzQ1U2bjhuLVZ6Q0FpaXNacUE3R1RuM2hJbktsYW9fNzBaeFF4aGsxIiwiSGlkZVRvb2xiYXJzIjp0cnVlLCJQQUxvZ28iOmZhbHNlLCJTUkNUIjoiQTR6RjB4cWJQTWJPQXhENWNleG05anJyblVDNXRld0JybUMwUGdJOG1EUTEifX0=",
-      "notes": "Live Indiana court calendar probate row. Case 02D02-2608-EU-000462. Hearing: Hearing. Court: Allen Superior Court 2. Hearing date: 2027-01-14. No safe tax/property owner match found; property address left unknown. Public assessor owner search returned 11 possible property candidates; review before using: 15820 Walnut St, Huntertown IN 46748 (Smith Andrew M & Darci A; Parcel 02-02-17-152-004.000-058); 10612 Walnut St, Leo IN 46765 (Smith Andrew M & Erika L; Parcel 02-03-15-381-007.000-082); 15057 Leo Creek Blvd, Leo IN 46765 (Smith Andrew C & Samantha K; Parcel 02-03-16-378-016.000-082); 802 Chesterton Trl, Fort Wayne IN 46825 (Smith Andrew D & Kristina A; Parcel 02-07-02-327-002.000-073); 4606 Hartford Dr, Fort Wayne IN 46835 (Smith Andrew M & Juliette L; Parcel 02-08-23-356-003.000-072).",
+      "public_records_url": "https://public.courts.in.gov/mycase/#/vw/CaseSummary/eyJ2Ijp7IkNhc2VUb2tlbiI6Iksta1lURXlUR1ZRV3JjNEhzRUVlMlViQUNCQmNHVXdvdThVaWpLRHRhUXMxIiwiSGlkZVRvb2xiYXJzIjp0cnVlLCJQQUxvZ28iOmZhbHNlLCJTUkNUIjoidmhubzhCbDVwX3BXQVZtSzZIeTdmd1ZSQW1mV25NdGpwNnlyNXdEYzhXdzEifX0=",
+      "notes": "Live Indiana court calendar probate row. Case 02D02-2608-EU-000462. Hearing: Hearing. Court: Allen Superior Court 2. Hearing date: 2027-01-14. No safe tax/property owner match found; property address left unknown. Public assessor owner search returned 11 possible property candidates; review before using: 15820 Walnut St, Huntertown IN 46748 (Smith Andrew M & Darci A; Parcel 02-02-17-152-004.000-058); 10612 Walnut St, Leo IN 46765 (Smith Andrew M & Erika L; Parcel 02-03-15-381-007.000-082); 15057 Leo Creek Blvd, Leo IN 46765 (Smith Andrew C & Samantha K; Parcel 02-03-16-378-016.000-082); 4606 Hartford Dr, Fort Wayne IN 46835 (Smith Andrew M & Juliette L; Parcel 02-08-23-356-003.000-072); 2209 Dodge Ave, Fort Wayne IN 46805 (Smith Andrew; Parcel 02-08-31-182-015.000-074).",
       "source_status": "live",
       "case_number": "02D02-2608-EU-000462",
       "probate_candidate_count": 11,
       "probate_property_candidate_count": 11,
       "probate_match_status": "needs-property-review",
-      "probate_candidate_addresses": "15820 Walnut St, Huntertown IN 46748 (Smith Andrew M & Darci A; Parcel 02-02-17-152-004.000-058); 10612 Walnut St, Leo IN 46765 (Smith Andrew M & Erika L; Parcel 02-03-15-381-007.000-082); 15057 Leo Creek Blvd, Leo IN 46765 (Smith Andrew C & Samantha K; Parcel 02-03-16-378-016.000-082); 802 Chesterton Trl, Fort Wayne IN 46825 (Smith Andrew D & Kristina A; Parcel 02-07-02-327-002.000-073); 4606 Hartford Dr, Fort Wayne IN 46835 (Smith Andrew M & Juliette L; Parcel 02-08-23-356-003.000-072)"
+      "probate_candidate_addresses": "15820 Walnut St, Huntertown IN 46748 (Smith Andrew M & Darci A; Parcel 02-02-17-152-004.000-058); 10612 Walnut St, Leo IN 46765 (Smith Andrew M & Erika L; Parcel 02-03-15-381-007.000-082); 15057 Leo Creek Blvd, Leo IN 46765 (Smith Andrew C & Samantha K; Parcel 02-03-16-378-016.000-082); 4606 Hartford Dr, Fort Wayne IN 46835 (Smith Andrew M & Juliette L; Parcel 02-08-23-356-003.000-072); 2209 Dodge Ave, Fort Wayne IN 46805 (Smith Andrew; Parcel 02-08-31-182-015.000-074)"
     },
     {
       "id": "FW-88a4b332b5",
@@ -3315,7 +3353,7 @@
         "decedent",
         "needs-property-review"
       ],
-      "public_records_url": "https://public.courts.in.gov/mycase/#/vw/CaseSummary/eyJ2Ijp7IkNhc2VUb2tlbiI6IjhfbkdMdVRmeERfTHhGMUVrT1VaX2dGdm1lX0wzNXAzNmdlWlRMcnFmeGcxIiwiSGlkZVRvb2xiYXJzIjp0cnVlLCJQQUxvZ28iOmZhbHNlLCJTUkNUIjoic3VRZkkzdW41QmtQSGxmYkxkWmJJSU5PaVNfUXJvOC1CNDJPOTZpV0UzdzEifX0=",
+      "public_records_url": "https://public.courts.in.gov/mycase/#/vw/CaseSummary/eyJ2Ijp7IkNhc2VUb2tlbiI6ImMtdVZDdlB4UHR0TmFncm9QOHFZTDVZRjlFWGZyMi1MTWFybWRrUmlOODAxIiwiSGlkZVRvb2xiYXJzIjp0cnVlLCJQQUxvZ28iOmZhbHNlLCJTUkNUIjoiUGRGX1kzRVljQWdyeGJrX3lDVEl0eHRONVBZc1F3ZTNIQ3NLY0xnWHBLdzEifX0=",
       "notes": "Live Indiana court calendar probate row. Case 02D02-2507-EU-000381. Hearing: Hearing on Rule to Show Cause for Failure to File. Court: Allen Superior Court 2. Hearing date: 2027-01-19. No safe tax/property owner match found; property address left unknown. Public assessor owner search returned 4 possible property candidates; review before using: 4019 Wayne Trce, Fort Wayne IN 46816 (Fox Victor G & Carol Sue; Parcel 02-13-20-376-001.000-070; Mailing 6926 E Tillman Rd, Fort Wayne IN 46816); 4025 E Paulding Rd, Fort Wayne IN 46816 (Fox Victor G & Carol Sue; Parcel 02-13-20-451-001.000-040; Mailing 6926 E Tillman Rd, Fort Wayne IN 46816); 5517 Meyer Rd, Fort Wayne IN 46806 (Fox Victor G & Carol S; Parcel 02-13-21-300-001.000-039; Mailing 6926 Tillman Rd, Fort Wayne IN 46816); 7501 Adams Center Rd, Fort Wayne IN 46816 (Fox Victor G & Carol S; Parcel 02-13-34-151-001.000-039; Mailing 6926 Tillman Rd, Fort Wayne IN 46816).",
       "source_status": "live",
       "case_number": "02D02-2507-EU-000381",
@@ -3355,7 +3393,7 @@
         "decedent",
         "probate-name-only"
       ],
-      "public_records_url": "https://public.courts.in.gov/mycase/#/vw/CaseSummary/eyJ2Ijp7IkNhc2VUb2tlbiI6ImotTDFKUWtTOTItNmdzY3o3d19lNWl1VGZ6bEdCVVc1eVlub0xHck93RTAxIiwiSGlkZVRvb2xiYXJzIjp0cnVlLCJQQUxvZ28iOmZhbHNlLCJTUkNUIjoiUmdWWHZuMEgySTZTMnA2eGRlZjlQZXU5ZG1HOWV4TWwwU0RpWUdWVG51UTEifX0=",
+      "public_records_url": "https://public.courts.in.gov/mycase/#/vw/CaseSummary/eyJ2Ijp7IkNhc2VUb2tlbiI6IkZDT2Y5dnQ5S2MtcmZpU3VUaGRtdE54YlRuMUJ4d0hNRVh4UjF5NVpVSkkxIiwiSGlkZVRvb2xiYXJzIjp0cnVlLCJQQUxvZ28iOmZhbHNlLCJTUkNUIjoiaUY4azdReXgyZ1lPUzJkSVA0NU42ZjBlS3FDRllMWjhoTFBNYUc3VHM2bzEifX0=",
       "notes": "Live Indiana court calendar probate row. Case 02D02-2410-EU-000513. Hearing: Hearing on Rule to Show Cause for Failure to File. Court: Allen Superior Court 2. Hearing date: 2027-01-19. No safe tax/property owner match found; property address left unknown.",
       "source_status": "live",
       "case_number": "02D02-2410-EU-000513",
@@ -3394,7 +3432,7 @@
         "decedent",
         "probate-name-only"
       ],
-      "public_records_url": "https://public.courts.in.gov/mycase/#/vw/CaseSummary/eyJ2Ijp7IkNhc2VUb2tlbiI6IjZ2RWFWc081VnB4STZlOHlOYjI3S1JRb3Vxb1B3eE41OXJhVDl4NDM2Sm8xIiwiSGlkZVRvb2xiYXJzIjp0cnVlLCJQQUxvZ28iOmZhbHNlLCJTUkNUIjoiMUhMZmxZZjFwTFF4Q3pKVk5keE5EUUctcDlQeGd3T0NEZG9vY0dCTXl6TTEifX0=",
+      "public_records_url": "https://public.courts.in.gov/mycase/#/vw/CaseSummary/eyJ2Ijp7IkNhc2VUb2tlbiI6Ijh2dkZGWEQ4SXNWY0stektHbFNDM3VOU0RuZ2ZWZmFHLW5yek5SVVcwaGsxIiwiSGlkZVRvb2xiYXJzIjp0cnVlLCJQQUxvZ28iOmZhbHNlLCJTUkNUIjoiTS0wWmZEcVFfWnRONWhyWHhUVEt6bndSbFA3Wm1TOWZiQng3ZmoyX0ZtSTEifX0=",
       "notes": "Live Indiana court calendar probate row. Case 02D02-2408-EU-000394. Hearing: Hearing on Rule to Show Cause for Failure to File. Court: Allen Superior Court 2. Hearing date: 2027-01-19. No safe tax/property owner match found; property address left unknown.",
       "source_status": "live",
       "case_number": "02D02-2408-EU-000394",
@@ -3433,7 +3471,7 @@
         "decedent",
         "needs-property-review"
       ],
-      "public_records_url": "https://public.courts.in.gov/mycase/#/vw/CaseSummary/eyJ2Ijp7IkNhc2VUb2tlbiI6ImlmbktpX1ZGcGx0OEkzUXFHcnRJcV9oRm14VW9BMHpFa09PWXp5S3k4MmcxIiwiSGlkZVRvb2xiYXJzIjp0cnVlLCJQQUxvZ28iOmZhbHNlLCJTUkNUIjoiTmUtb0VmdEt0WU1pbHY3VXp2QXZFZjNYODVkS3BxcFN0MTA1MXVpRVFORTEifX0=",
+      "public_records_url": "https://public.courts.in.gov/mycase/#/vw/CaseSummary/eyJ2Ijp7IkNhc2VUb2tlbiI6IkZaZ0F1UFpxVURkN3hBQUhGS19hb1VEemJDZnJPVWRJUHl0M1hkcWpwYUkxIiwiSGlkZVRvb2xiYXJzIjp0cnVlLCJQQUxvZ28iOmZhbHNlLCJTUkNUIjoiUk54dWlnLUhWMlc2a29OTk93Ni1UT1RUQWNtRklYb0cyV3NUZHFkNG02MDEifX0=",
       "notes": "Live Indiana court calendar probate row. Case 02D02-2309-ES-000034. Hearing: Hearing on Rule to Show Cause for Failure to File. Court: Allen Superior Court 2. Hearing date: 2027-01-19. No safe tax/property owner match found; property address left unknown. Public assessor owner search returned 2 possible property candidates; review before using: 3002 Lillie St, Fort Wayne IN 46806 (Williams Dorothy J; Parcel 02-12-13-232-012.000-074; Mailing PO Box 11905, Fort Wayne IN 46861); 3010 Lillie St, Fort Wayne IN 46806 (Williams Dorothy J; Parcel 02-12-13-232-013.000-074; Mailing PO Box 11905, Fort Wayne IN 46861).",
       "source_status": "live",
       "case_number": "02D02-2309-ES-000034",
@@ -3473,7 +3511,7 @@
         "decedent",
         "probate-name-only"
       ],
-      "public_records_url": "https://public.courts.in.gov/mycase/#/vw/CaseSummary/eyJ2Ijp7IkNhc2VUb2tlbiI6IjRyc3phRUNhODN4b3BwbzdDYnc5MkF3SlY1V0dtZXhRdmNONVhwRXFXRW8xIiwiSGlkZVRvb2xiYXJzIjp0cnVlLCJQQUxvZ28iOmZhbHNlLCJTUkNUIjoieHFqcWt2MWhXdHVMeVRUN0hTcG5lb085ZktrendiRGZlemJZTmZSbmFyazEifX0=",
+      "public_records_url": "https://public.courts.in.gov/mycase/#/vw/CaseSummary/eyJ2Ijp7IkNhc2VUb2tlbiI6ImxidGJ4d0czMHpSbnQ2dE5zdDN5Y3ByZHVTSGdjRFJRakVncDNjX0hlc28xIiwiSGlkZVRvb2xiYXJzIjp0cnVlLCJQQUxvZ28iOmZhbHNlLCJTUkNUIjoia2R5MlRkY3ZZOGV2RUszVDdwbjY4d2VnODdkMHNiTjRXbENxcnZLVzFaTTEifX0=",
       "notes": "Live Indiana court calendar probate row. Case 02D02-1907-EU-000346. Hearing: Hearing on Rule to Show Cause for Failure to File. Court: Allen Superior Court 2. Hearing date: 2027-01-20. No safe tax/property owner match found; property address left unknown.",
       "source_status": "live",
       "case_number": "02D02-1907-EU-000346",
@@ -3513,7 +3551,7 @@
         "property-record-matched",
         "probate-property-matched"
       ],
-      "public_records_url": "https://public.courts.in.gov/mycase/#/vw/CaseSummary/eyJ2Ijp7IkNhc2VUb2tlbiI6ImZxRjB6dEdyLUthY0VBLXRlTlREZkhNQ3NIdjNtQWNLTm1PUlM1YXNCR00xIiwiSGlkZVRvb2xiYXJzIjp0cnVlLCJQQUxvZ28iOmZhbHNlLCJTUkNUIjoiNDE3VFI3V2FmZFdveWFlWTJ0TmVVeWVCVmR5SzJSazJCV1VfZUoxOFVDbzEifX0=",
+      "public_records_url": "https://public.courts.in.gov/mycase/#/vw/CaseSummary/eyJ2Ijp7IkNhc2VUb2tlbiI6IjVWSjgwYk0tVkp4cWphdDlXRkNEQzJ2RHNpQzRrYURyWDZWZDI0dGV5ZEExIiwiSGlkZVRvb2xiYXJzIjp0cnVlLCJQQUxvZ28iOmZhbHNlLCJTUkNUIjoiNmNsZ2ZQR0F1Qm0zZUZpSDJWMnZnR2FTUnRpTkR1OHlabnc0Z1dlSGNMSTEifX0=",
       "notes": "Live Indiana court calendar probate row. Case 02D02-2606-ES-000017. Hearing: Attorney Conference. Court: Allen Superior Court 2. Hearing date: 2027-01-20. No safe tax/property owner match found; property address left unknown. Public assessor owner search returned one safe property match: 7311 Beaty Ave, Fort Wayne IN 46809 (Dickson Jeffry A; Parcel 02-12-33-203-010.000-074).",
       "source_status": "live",
       "case_number": "02D02-2606-ES-000017",
@@ -3553,7 +3591,7 @@
         "decedent",
         "probate-name-only"
       ],
-      "public_records_url": "https://public.courts.in.gov/mycase/#/vw/CaseSummary/eyJ2Ijp7IkNhc2VUb2tlbiI6IjFaRkc2eDVXOG41ejkxazFyVzhCNnk5OUlEb2dtbFhGY0ZlcjFYSnVISDgxIiwiSGlkZVRvb2xiYXJzIjp0cnVlLCJQQUxvZ28iOmZhbHNlLCJTUkNUIjoiT1ZMNUlsTTFwVHdpOFZYOVc1VVdiRTdkTFphNkNIWklfNU1QWWZDcWw0czEifX0=",
+      "public_records_url": "https://public.courts.in.gov/mycase/#/vw/CaseSummary/eyJ2Ijp7IkNhc2VUb2tlbiI6ImxLaEZqME1TVWlVRkxqMWVidHZGSkhSQV9RNEZLNlRvRDRtMW1oN1VCejQxIiwiSGlkZVRvb2xiYXJzIjp0cnVlLCJQQUxvZ28iOmZhbHNlLCJTUkNUIjoiZXV2WmJGcWU1SXE2SlI2Z2pMT1lBNUtOcUR6VlZiNDFkUmdTUUVRMlNrZzEifX0=",
       "notes": "Live Indiana court calendar probate row. Case 02D02-2308-EU-000452. Hearing: Hearing on Rule to Show Cause for Failure to File. Court: Allen Superior Court 2. Hearing date: 2027-01-20. No safe tax/property owner match found; property address left unknown.",
       "source_status": "live",
       "case_number": "02D02-2308-EU-000452",
@@ -3592,7 +3630,7 @@
         "decedent",
         "probate-name-only"
       ],
-      "public_records_url": "https://public.courts.in.gov/mycase/#/vw/CaseSummary/eyJ2Ijp7IkNhc2VUb2tlbiI6IkF0ejE5YW9MWG84aHc4bjR6T1gzb0pIUXhaQU1STldxeFNHRFRXaTNjMmcxIiwiSGlkZVRvb2xiYXJzIjp0cnVlLCJQQUxvZ28iOmZhbHNlLCJTUkNUIjoiRTRVRzJ1ZEQzOUwzM2ZDQ2hSa0gyQkpQWHo1V3RRMEpsTkcwNU44RlkwTTEifX0=",
+      "public_records_url": "https://public.courts.in.gov/mycase/#/vw/CaseSummary/eyJ2Ijp7IkNhc2VUb2tlbiI6Im54R1NHV1NOd1ZxMXhWblhEVC1nbEpyMzAtN0ZEZXpaajkwVTIzREpkUTQxIiwiSGlkZVRvb2xiYXJzIjp0cnVlLCJQQUxvZ28iOmZhbHNlLCJTUkNUIjoiNU9MNFE4VFBiU09QbTBwOUpnVWJTbjFmMjBEZlhCREhDUGJ4b051amlZODEifX0=",
       "notes": "Live Indiana court calendar probate row. Case 02D02-2305-EU-000255. Hearing: Hearing. Court: Allen Superior Court 2. Hearing date: 2027-01-21. No safe tax/property owner match found; property address left unknown.",
       "source_status": "live",
       "case_number": "02D02-2305-EU-000255",
@@ -3631,7 +3669,7 @@
         "decedent",
         "probate-name-only"
       ],
-      "public_records_url": "https://public.courts.in.gov/mycase/#/vw/CaseSummary/eyJ2Ijp7IkNhc2VUb2tlbiI6InhzNHVDdzZUVFpZVE5rTzBZSF9zSl9EdjN1VmE5WkVyRmtHdS1TaFBhN0kxIiwiSGlkZVRvb2xiYXJzIjp0cnVlLCJQQUxvZ28iOmZhbHNlLCJTUkNUIjoiRUtwa1Q0NWc0MzBnUGJRLXJSaDJLXzhtdko3enRIX05CYUZlQmlIVkNfczEifX0=",
+      "public_records_url": "https://public.courts.in.gov/mycase/#/vw/CaseSummary/eyJ2Ijp7IkNhc2VUb2tlbiI6Ii02SXVZTS1hR3lhS0F0LUJWYU1XT05IQVlNRUk3SHlIRzk3UThZaTJDcncxIiwiSGlkZVRvb2xiYXJzIjp0cnVlLCJQQUxvZ28iOmZhbHNlLCJTUkNUIjoiaklxQ1JsS0tJM2YtYzgya3dqWE5JR3hWT0ZMWFpRVWdRbGVnUWl4RE96dzEifX0=",
       "notes": "Live Indiana court calendar probate row. Case 02D02-2610-EU-000554. Hearing: Hearing. Court: Allen Superior Court 2. Hearing date: 2027-01-21. No safe tax/property owner match found; property address left unknown.",
       "source_status": "live",
       "case_number": "02D02-2610-EU-000554",
@@ -3671,7 +3709,7 @@
         "property-record-matched",
         "probate-property-matched"
       ],
-      "public_records_url": "https://public.courts.in.gov/mycase/#/vw/CaseSummary/eyJ2Ijp7IkNhc2VUb2tlbiI6ImNUbDBsaTVscng1MWtBOERmUk5KeHMyRVdQLWtuZFZxQklDdDdyQ2pQeG8xIiwiSGlkZVRvb2xiYXJzIjp0cnVlLCJQQUxvZ28iOmZhbHNlLCJTUkNUIjoieWp2cmdkaE85NkdhU2lMWUVTVWxKQXF3Z21RZUEzNk1nd2x3Wl9sa0RyNDEifX0=",
+      "public_records_url": "https://public.courts.in.gov/mycase/#/vw/CaseSummary/eyJ2Ijp7IkNhc2VUb2tlbiI6Ikg3Q2U0aGVkUFJQYTZhWW12T1ByaGktWHJjLWtRRGVta0psSFpVYWczZ1UxIiwiSGlkZVRvb2xiYXJzIjp0cnVlLCJQQUxvZ28iOmZhbHNlLCJTUkNUIjoiNU9MNFE4VFBiU09QbTBwOUpnVWJTbjIyZnVGUC1uRmowRXR1NGVsellXODEifX0=",
       "notes": "Live Indiana court calendar probate row. Case 02D02-2508-ES-000032. Hearing: Hearing. Court: Allen Superior Court 2. Hearing date: 2027-01-21. No safe tax/property owner match found; property address left unknown. Public assessor owner search returned one safe property match: 1429 Edgewater Ave, Fort Wayne IN 46805 (Schroeder Todd A; Parcel 02-12-01-232-014.000-074).",
       "source_status": "live",
       "case_number": "02D02-2508-ES-000032",
@@ -3711,7 +3749,7 @@
         "decedent",
         "probate-name-only"
       ],
-      "public_records_url": "https://public.courts.in.gov/mycase/#/vw/CaseSummary/eyJ2Ijp7IkNhc2VUb2tlbiI6IkRCeko3LUREMXBqc1dVaUpWZHllbGVaZ0V2aTJlRHNlVVR4eFNwVG5qSEExIiwiSGlkZVRvb2xiYXJzIjp0cnVlLCJQQUxvZ28iOmZhbHNlLCJTUkNUIjoiZkUyX2M4c2lvRkM1cC1QVnZSZmpKQWNOUTRZRDZkb1VfenNzN0dXRDRWRTEifX0=",
+      "public_records_url": "https://public.courts.in.gov/mycase/#/vw/CaseSummary/eyJ2Ijp7IkNhc2VUb2tlbiI6IjkwQVpIRjN1TU9RbmdVWXpzWFM5VmxoMDNRLTJkaXBsOGRHUzhmY0pKcXcxIiwiSGlkZVRvb2xiYXJzIjp0cnVlLCJQQUxvZ28iOmZhbHNlLCJTUkNUIjoiZGhZX0NhUHh0T09UOG5mNW16b2VQZm5nYWhtNExQOHB4ZFgyT2Z1elJXQTEifX0=",
       "notes": "Live Indiana court calendar probate row. Case 02D02-2304-EU-000243. Hearing: Hearing on Rule to Show Cause for Failure to File. Court: Allen Superior Court 2. Hearing date: 2027-01-25. No safe tax/property owner match found; property address left unknown.",
       "source_status": "live",
       "case_number": "02D02-2304-EU-000243",
@@ -3750,7 +3788,7 @@
         "decedent",
         "probate-name-only"
       ],
-      "public_records_url": "https://public.courts.in.gov/mycase/#/vw/CaseSummary/eyJ2Ijp7IkNhc2VUb2tlbiI6InB1U1REelU0V0RYVWdGaE16amVaYU5pVlZPOVNILTZPU0psLU9mLWQ2azQxIiwiSGlkZVRvb2xiYXJzIjp0cnVlLCJQQUxvZ28iOmZhbHNlLCJTUkNUIjoiYkZKYllsc0ZZTkVDRUhoNmxTZWNCY1R2UHRZMEl0OXFnc21VcjF3LTBPUTEifX0=",
+      "public_records_url": "https://public.courts.in.gov/mycase/#/vw/CaseSummary/eyJ2Ijp7IkNhc2VUb2tlbiI6Inc3cVM4Q292WVBpRi1KZWVScjhSa1BSem5adzdCaXJVS2stVzliX2lDWFkxIiwiSGlkZVRvb2xiYXJzIjp0cnVlLCJQQUxvZ28iOmZhbHNlLCJTUkNUIjoiSU5YREJRNll0dUVLbjVfOGZ6QmhTOU5aNjNXU2p0akd5ZUhPTzVtdW53MDEifX0=",
       "notes": "Live Indiana court calendar probate row. Case 02D02-2510-EU-000514. Hearing: Hearing on Rule to Show Cause for Failure to File. Court: Allen Superior Court 2. Hearing date: 2027-01-25. No safe tax/property owner match found; property address left unknown.",
       "source_status": "live",
       "case_number": "02D02-2510-EU-000514",
@@ -3790,7 +3828,7 @@
         "property-record-matched",
         "probate-property-matched"
       ],
-      "public_records_url": "https://public.courts.in.gov/mycase/#/vw/CaseSummary/eyJ2Ijp7IkNhc2VUb2tlbiI6InVnNWdNYi1hazg0dnFQdC1oMXlJUllOTUJTQkpWb2x1STRWcUFrYlBTN1kxIiwiSGlkZVRvb2xiYXJzIjp0cnVlLCJQQUxvZ28iOmZhbHNlLCJTUkNUIjoibExJSDlEa0hISGF5NXoxeVd1TUdUWm9RNUpwWDBKTmFwMzY4Y2ZwTjZjWTEifX0=",
+      "public_records_url": "https://public.courts.in.gov/mycase/#/vw/CaseSummary/eyJ2Ijp7IkNhc2VUb2tlbiI6ImVnY04tVXhBUUlXcTVhOWZLZGYza00tSWdqSDhoZV80dTdiR3NtYUFaSWcxIiwiSGlkZVRvb2xiYXJzIjp0cnVlLCJQQUxvZ28iOmZhbHNlLCJTUkNUIjoid0JFQ0s3bzNKWkppS0xyemVndklFekswU1phTHVvekxvclNGSjNrMHR6bzEifX0=",
       "notes": "Live Indiana court calendar probate row. Case 02D02-2605-EU-000263. Hearing: Attorney Conference. Court: Allen Superior Court 2. Hearing date: 2027-01-25. No safe tax/property owner match found; property address left unknown. Public assessor owner search returned one safe property match: 4470 Fenwick Dr, New Haven IN 46774 (Muniz Luis A; Parcel 02-13-24-106-019.000-041).",
       "source_status": "live",
       "case_number": "02D02-2605-EU-000263",
@@ -3831,7 +3869,7 @@
         "property-record-matched",
         "probate-property-matched"
       ],
-      "public_records_url": "https://public.courts.in.gov/mycase/#/vw/CaseSummary/eyJ2Ijp7IkNhc2VUb2tlbiI6InpDa251VHlKZE5lSnZWM2NhTm5pOTQ5Z2tHTklvdnpfZXJxZHlOeHpzSmMxIiwiSGlkZVRvb2xiYXJzIjp0cnVlLCJQQUxvZ28iOmZhbHNlLCJTUkNUIjoiTVRMTV94eTJXYi1kR25RbWNJWW5kVjllYWJiVVZfWUkxeGVEQWVmV1RaQTEifX0=",
+      "public_records_url": "https://public.courts.in.gov/mycase/#/vw/CaseSummary/eyJ2Ijp7IkNhc2VUb2tlbiI6IkRQRHZVNDFCZWxLV0VRQXM4WVEyZHZSYzkwZ3FUOFgtVlhHTU12aVMybEkxIiwiSGlkZVRvb2xiYXJzIjp0cnVlLCJQQUxvZ28iOmZhbHNlLCJTUkNUIjoiSktHWWc5cHp4YXVZQXdzdTU3cnBEb0lKU3NHSnRNUHZGYzVqcF91aFFxODEifX0=",
       "notes": "Live Indiana court calendar probate row. Case 02D02-2304-EU-000238. Hearing: Pretrial Conference. Court: Allen Superior Court 2. Hearing date: 2027-01-25. No safe tax/property owner match found; property address left unknown. Public assessor owner search returned one safe property match: 1106 Degroff St, Fort Wayne IN 46808 (Rogers Timothy C & Richard M & Robert A & Melissa Edna; Parcel 02-12-03-256-011.000-074).",
       "source_status": "live",
       "case_number": "02D02-2304-EU-000238",
@@ -3874,7 +3912,7 @@
         "probate-property-matched",
         "absentee-owner"
       ],
-      "public_records_url": "https://public.courts.in.gov/mycase/#/vw/CaseSummary/eyJ2Ijp7IkNhc2VUb2tlbiI6IjlfQ2VKLVV3eEV1eUZsNlJuSTNrbzJNZTNieXBCVDdCbVlEaU5GUkQ1U2cxIiwiSGlkZVRvb2xiYXJzIjp0cnVlLCJQQUxvZ28iOmZhbHNlLCJTUkNUIjoibEtXVmRsN3MyNjAyTVI1LXRQeEVHZjV2RVJVeFQ1Zm5sSURhU0pKUkdpMDEifX0=",
+      "public_records_url": "https://public.courts.in.gov/mycase/#/vw/CaseSummary/eyJ2Ijp7IkNhc2VUb2tlbiI6IkZIbEpIRlRPbGVrTlBmU3JqQUd0VGVKSU5lNHJmT1ZIOW93cjJzWHdrMmcxIiwiSGlkZVRvb2xiYXJzIjp0cnVlLCJQQUxvZ28iOmZhbHNlLCJTUkNUIjoidmNnYXZPZHhDOVdYV19wbWk1NXFEMkZUMGVXcXgzS3JId3N6MjUtbEZpbzEifX0=",
       "notes": "Live Indiana court calendar probate row. Case 02D02-2406-ES-000038. Hearing: Hearing on Rule to Show Cause for Failure to File. Court: Allen Superior Court 2. Hearing date: 2027-01-27. No safe tax/property owner match found; property address left unknown. Public assessor owner search returned one safe property match: 118 W Pontiac St, Fort Wayne IN 46807 (Meyer Herman V; Parcel 02-12-11-462-008.000-074; Mailing 118 W Pontiac St Apt B, Fort Wayne IN 46807).",
       "source_status": "live",
       "case_number": "02D02-2406-ES-000038",
@@ -3914,7 +3952,7 @@
         "decedent",
         "probate-name-only"
       ],
-      "public_records_url": "https://public.courts.in.gov/mycase/#/vw/CaseSummary/eyJ2Ijp7IkNhc2VUb2tlbiI6IjJZejRzeEZjMlVkUjQtbktPdUNCd0dYY2Y2NEV3Ml9zd2xEd0F4R2kwMzAxIiwiSGlkZVRvb2xiYXJzIjp0cnVlLCJQQUxvZ28iOmZhbHNlLCJTUkNUIjoiTENGWGtHX1hZZllsQlEwMGZiT1N5TnRDOURlcE10b1Vtdk1HamxjYU5VVTEifX0=",
+      "public_records_url": "https://public.courts.in.gov/mycase/#/vw/CaseSummary/eyJ2Ijp7IkNhc2VUb2tlbiI6InRfQWw4T2pBUVBuSWQ0Q3RWdW4xWF83bWt0NTY0U3ZweENjbzNPUXpRYXcxIiwiSGlkZVRvb2xiYXJzIjp0cnVlLCJQQUxvZ28iOmZhbHNlLCJTUkNUIjoiZGhMMWV0TW5pNnVZR1hiTWJzZjhRVjlzM0gzZFU5RzYxU2Z5Z0t1bndnTTEifX0=",
       "notes": "Live Indiana court calendar probate row. Case 02D02-2603-EU-000111. Hearing: Hearing. Court: Allen Superior Court 2. Hearing date: 2027-01-28. No safe tax/property owner match found; property address left unknown.",
       "source_status": "live",
       "case_number": "02D02-2603-EU-000111",
